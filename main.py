@@ -14,5 +14,6 @@ def main() -> None:
         handle.write(TEXT)
 
 
+# Entry point.
 if __name__ == "__main__":
     main()
